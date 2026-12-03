@@ -42,7 +42,7 @@ class Game
   sf::Sprite fox{ fox_texture };
   sf::Sprite fox2{ fox_texture };
 
-  // "Don't click" character (red bird for now, swap in your own texture later)
+  // "Don't click" character 
   sf::Sprite bad{ bird_texture };
 
   // Font and text

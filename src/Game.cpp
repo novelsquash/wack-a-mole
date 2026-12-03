@@ -20,7 +20,7 @@ bool Game::init()
 
   // Bird setup
   bird.setOrigin({ bird.getLocalBounds().size.x / 2.0f,
-                   bird.getLocalBounds().size.y / 2.0f });
+                   bird.getLocalBounds().size.y / 2.0f }); // helped by a friend 
   bird.setPosition({ 100, 100 });
   bird.setScale({ 0.5f, 0.5f });
 
